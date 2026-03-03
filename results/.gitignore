@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# envs
+venv/
+env/
+myenv/
+
+# Streamlit
+.streamlit/
+
+# VS Code / AI tools
+.cursor/
+.codex/
+.vscode/
+
+# Node / extensions
+node_modules/
+
+# System
+.DS_Store
